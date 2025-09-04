@@ -1,0 +1,16 @@
+{
+"type": "FeatureCollection",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::32718" } },
+"features": [
+{ "type": "Feature", "properties": { "name": "chi0327-0000" }, "geometry": { "type": "LineString", "coordinates": [ [ 809240.633158509037457, 6323456.403456369414926 ], [ 808889.343026686226949, 6323647.994480337947607 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0327-0001" }, "geometry": { "type": "LineString", "coordinates": [ [ 809299.039115089224651, 6323566.711344085633755 ], [ 808926.707174761337228, 6323713.218378757126629 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0327-0002" }, "geometry": { "type": "LineString", "coordinates": [ [ 809332.30790890858043, 6323691.142489609308541 ], [ 808942.606646383879706, 6323781.787458263337612 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0327-0003" }, "geometry": { "type": "LineString", "coordinates": [ [ 809354.388155284337699, 6323795.495338298380375 ], [ 808961.845954356482252, 6323873.237964902073145 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0327-0004" }, "geometry": { "type": "LineString", "coordinates": [ [ 809374.141751718241721, 6323903.031384037807584 ], [ 808978.392552435630932, 6323962.219635127112269 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0327-0005" }, "geometry": { "type": "LineString", "coordinates": [ [ 809386.501047810772434, 6324010.024659005925059 ], [ 808988.773243148578331, 6324054.061851598322392 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0327-0006" }, "geometry": { "type": "LineString", "coordinates": [ [ 809397.820170107763261, 6324116.606726968660951 ], [ 808998.798420384875499, 6324146.470574660226703 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0327-0007" }, "geometry": { "type": "LineString", "coordinates": [ [ 809402.605294064502232, 6324235.056333681568503 ], [ 809002.483888540649787, 6324227.419962225481868 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0327-0008" }, "geometry": { "type": "LineString", "coordinates": [ [ 809393.711427829461172, 6324349.164723910391331 ], [ 808995.283778547775, 6324312.60096585098654 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0327-0009" }, "geometry": { "type": "LineString", "coordinates": [ [ 809383.303500955807976, 6324450.883494669571519 ], [ 808985.197734282235615, 6324409.866709673777223 ] ] } }
+]
+}

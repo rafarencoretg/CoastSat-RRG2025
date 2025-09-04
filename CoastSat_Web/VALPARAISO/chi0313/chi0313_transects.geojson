@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"features": [
+{ "type": "Feature", "properties": { "name": "chi0313-0000" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.457346, -32.699701 ], [ -71.461164, -32.698095 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0313-0001" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.456876, -32.698902 ], [ -71.460686, -32.697282 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0313-0002" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.456361, -32.698043 ], [ -71.460234, -32.696533 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0313-0003" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.45592, -32.697148 ], [ -71.459858, -32.695765 ] ] } }
+]
+}

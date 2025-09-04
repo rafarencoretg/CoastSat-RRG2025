@@ -1,0 +1,7 @@
+{
+"type": "FeatureCollection",
+"features": [
+{ "type": "Feature", "properties": { "name": "chi0309-0000" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.4295, -32.622858 ], [ -71.43376, -32.62297 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0309-0001" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.429533, -32.621968 ], [ -71.433792, -32.62208 ] ] } }
+]
+}

@@ -1,0 +1,6 @@
+{
+"type": "FeatureCollection",
+"features": [
+{ "type": "Feature", "properties": { "SiteId": "chi0311", "pk": "id_chi0311" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -71.443551, -32.687581 ], [ -71.437473, -32.659807 ], [ -71.444867, -32.658649 ], [ -71.450947, -32.686423 ], [ -71.443551, -32.687581 ] ] ] } }
+]
+}

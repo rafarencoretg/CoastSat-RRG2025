@@ -1,0 +1,6 @@
+{
+"type": "FeatureCollection",
+"features": [
+{ "type": "Feature", "properties": { "SiteId": "aus0206", "pk": "id_aus0206" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 151.299428, -33.700428 ], [ 151.295238, -33.735129 ], [ 151.306456, -33.736074 ], [ 151.310641, -33.701372 ], [ 151.299428, -33.700428 ] ] ] } }
+]
+}

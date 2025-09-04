@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::32718" } },
+"features": [
+{ "type": "Feature", "properties": { "name": "chi0312-0000" }, "geometry": { "type": "LineString", "coordinates": [ [ 832914.667803848627955, 6377524.443377802148461 ], [ 832622.431357307708822, 6377798.01900776848197 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0312-0001" }, "geometry": { "type": "LineString", "coordinates": [ [ 832994.287430815631524, 6377610.518702040426433 ], [ 832679.56870474817697, 6377857.85983626358211 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0312-0002" }, "geometry": { "type": "LineString", "coordinates": [ [ 833059.175523528712802, 6377708.194268592633307 ], [ 832724.262936657294631, 6377927.557902544736862 ] ] } }
+]
+}

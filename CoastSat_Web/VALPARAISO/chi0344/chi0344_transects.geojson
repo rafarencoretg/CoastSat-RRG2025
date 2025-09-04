@@ -1,0 +1,33 @@
+{
+"type": "FeatureCollection",
+"features": [
+{ "type": "Feature", "properties": { "name": "chi0344-0000" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.829176, -33.903936 ], [ -71.8332, -33.90262 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0001" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.828786, -33.903106 ], [ -71.832802, -33.901772 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0002" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.82844, -33.902384 ], [ -71.832337, -33.900825 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0003" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.827967, -33.901688 ], [ -71.831754, -33.899949 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0004" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.82744, -33.900876 ], [ -71.831252, -33.899175 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0005" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.82692, -33.900056 ], [ -71.830761, -33.898403 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0006" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.826356, -33.89911 ], [ -71.830355, -33.897741 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0007" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.825962, -33.898112 ], [ -71.830083, -33.897025 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0008" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.825595, -33.897099 ], [ -71.829814, -33.896317 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0009" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.825414, -33.896059 ], [ -71.829697, -33.895572 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0010" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.825262, -33.895097 ], [ -71.829564, -33.894748 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0011" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.82519, -33.894146 ], [ -71.829503, -33.8939 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0012" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.825117, -33.893316 ], [ -71.829415, -33.892934 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0013" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.824977, -33.89248 ], [ -71.829258, -33.891985 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0014" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.824845, -33.891673 ], [ -71.829093, -33.891006 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0015" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.824616, -33.890882 ], [ -71.82882, -33.890044 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0016" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.824384, -33.890067 ], [ -71.82855, -33.889107 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0017" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.824089, -33.889287 ], [ -71.828197, -33.888168 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0018" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.823691, -33.88828 ], [ -71.827902, -33.887468 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0019" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.823512, -33.887185 ], [ -71.827807, -33.886781 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0020" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.823394, -33.886085 ], [ -71.827716, -33.886087 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0021" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.823514, -33.884987 ], [ -71.827808, -33.8854 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0022" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.823652, -33.884119 ], [ -71.827952, -33.884481 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0023" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.823723, -33.88327 ], [ -71.828034, -33.883533 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0024" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.82381, -33.88232 ], [ -71.828109, -33.882685 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0025" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.823953, -33.88138 ], [ -71.82824, -33.881838 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0026" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.824101, -33.880427 ], [ -71.828367, -33.881003 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0344-0027" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.824321, -33.879485 ], [ -71.828562, -33.880177 ] ] } }
+]
+}

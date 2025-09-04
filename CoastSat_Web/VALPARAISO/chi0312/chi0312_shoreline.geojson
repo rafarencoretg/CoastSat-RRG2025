@@ -1,0 +1,6 @@
+{
+"type": "FeatureCollection",
+"features": [
+{ "type": "Feature", "properties": { "SiteId": "chi0312", "MedianSlope": 0.0765, "MeanTrend": -0.01 }, "geometry": { "type": "LineString", "coordinates": [ [ -71.45114, -32.688624 ], [ -71.450002, -32.687327 ], [ -71.449531, -32.686717 ] ] } }
+]
+}

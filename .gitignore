@@ -1,0 +1,17 @@
+*.gif
+*.pyc
+*.mat
+*.tif
+*.png
+*.PNG
+*.jpeg
+*.mp4
+*.jpg
+*.pkl
+*.txt
+*checkpoint.ipynb
+*.csv
+*.xml
+/deprecated
+/worked_example
+/.virtual_documents

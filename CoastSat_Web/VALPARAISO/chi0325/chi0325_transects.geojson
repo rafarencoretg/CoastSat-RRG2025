@@ -1,0 +1,28 @@
+{
+"type": "FeatureCollection",
+"features": [
+{ "type": "Feature", "properties": { "name": "chi0325-0000" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.552079, -33.012076 ], [ -71.555803, -33.0103 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0325-0001" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.551502, -33.011212 ], [ -71.555326, -33.009595 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0325-0002" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.551013, -33.010283 ], [ -71.554953, -33.008876 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0325-0003" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.550585, -33.009398 ], [ -71.554574, -33.008092 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0325-0004" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.550192, -33.008502 ], [ -71.554226, -33.007298 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0325-0005" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.549832, -33.007607 ], [ -71.553899, -33.006485 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0325-0006" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.549488, -33.006689 ], [ -71.553598, -33.005686 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0325-0007" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.549202, -33.005775 ], [ -71.55334, -33.004856 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0325-0008" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.548928, -33.004898 ], [ -71.553069, -33.003989 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0325-0009" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.548649, -33.003985 ], [ -71.552813, -33.003157 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0325-0010" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.548415, -33.003068 ], [ -71.552598, -33.002311 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0325-0011" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.54819, -33.002187 ], [ -71.552374, -33.00143 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0325-0012" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.547965, -33.001306 ], [ -71.552149, -33.000549 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0325-0013" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.547727, -33.000365 ], [ -71.551938, -32.999727 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0325-0014" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.547556, -32.999382 ], [ -71.551801, -32.998928 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0325-0015" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.547446, -32.998516 ], [ -71.551681, -32.998001 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0325-0016" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.547259, -32.997647 ], [ -71.551488, -32.997098 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0325-0017" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.547109, -32.996659 ], [ -71.551367, -32.996301 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0325-0018" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.547034, -32.995776 ], [ -71.551288, -32.995386 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0325-0019" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.546896, -32.994982 ], [ -71.551118, -32.994398 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0325-0020" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.546709, -32.994122 ], [ -71.55092, -32.993485 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0325-0021" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.546503, -32.993117 ], [ -71.550755, -32.992715 ] ] } },
+{ "type": "Feature", "properties": { "name": "chi0325-0022" }, "geometry": { "type": "LineString", "coordinates": [ [ -71.54644, -32.992105 ], [ -71.550713, -32.991929 ] ] } }
+]
+}
